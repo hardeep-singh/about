@@ -1,247 +1,430 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hardeep Singh - Resume</title>
+    <title>Hardeep Singh - Tech Lead &amp; iOS Developer</title>
+    <meta name="description" content="Hardeep Singh — Tech Lead and iOS Developer in Auckland, New Zealand with 12+ years building scalable, high-quality mobile apps in Swift and SwiftUI.">
+    <meta property="og:title" content="Hardeep Singh - Tech Lead & iOS Developer">
+    <meta property="og:description" content="12+ years building scalable, high-quality iOS apps with Swift, SwiftUI and CI/CD.">
+    <meta property="og:image" content="https://www.hardeep-singh.com/assets/profile.jpg">
+    <meta property="og:url" content="https://www.hardeep-singh.com">
+    <meta name="theme-color" content="#0b0f14">
+    <link rel="icon" href="assets/profile.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
-    <style>
-        footer {
-            text-align: center;
-            padding: 10px 0;
-            position: relative;
-            width: 100%;
-            bottom: 0;
-        }
-        .content {
-            flex: 1;
-        }
-        .container_header {
-            max-width: 800px;
-            margin: 0px auto;
-            padding: 0px;
-            background-color: #66cca200;
-            border-radius: 8px;
-            box-shadow: 0 0 0px rgba(0, 0, 0, 0);
-        }
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #212121;
-            color: #c3bcbc;
-            line-height: 1.6;
-        }
-        .container {
-            max-width: 800px;
-            margin: 20px auto;
-            padding: 20px;
-            background-color: #66cca205;
-            border-radius: 8px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-        }
-        h1, h2, h3 {
-            color: #66cca2;
-        }
-        a {
-            color: #7f85f5;
-            text-decoration: none;
-        }
-        .right {
-            text-align: right;
-        }
-        .section {
-            margin-bottom: 20px;
-        }
-        ul {
-            list-style: none;
-            padding: 0;
-        }
-        ul li::before {
-            content: "• ";
-            color: #66cca2;
-        }
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-        }
-        .skills span {
-            background-color: #383333;
-            color: #66cca2;
-            padding: 5px 10px;
-            margin: 5px;
-            border-radius: 5px;
-            font-size: 14px;
-        }
-        @media (max-width: 600px) {
-            body {
-                padding: 10px;
-            }
-            .container {
-                padding: 10px;
-            }
-        }
-    </style>
 </head>
 <body>
 
-    <div class="container_header">
-
-<h1>Hardeep Singh</h1>
-
+<header class="nav" id="top">
+    <div class="nav-inner">
+        <a href="#top" class="brand">Hardeep<span>.</span></a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+        <nav class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#awards">Awards</a>
+            <a href="#contact" class="btn btn-small">Contact</a>
+        </nav>
     </div>
+</header>
 
-<div class="container">
-    <header>
-
-        <div class="left">
-            <p><i class="fas fa-envelope" style="color: #66cca2;"></i> <a href="mailto:contact@hardeep-singh.com">contact@hardeep-singh.com</a></p>
-            <p><i class="fas fa-phone" style="color: #66cca2;"></i> <a href="tel:0223121404">022 312 1404</a></p>
-<p><i class="fas fa-map-marker-alt" style="color: #66cca2;"></i> <a href="https://www.google.com/maps/place/Auckland,+New+Zealand" target="_blank">Auckland, New Zealand</a></p>
+<main>
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text reveal">
+                <p class="eyebrow"><span class="dot"></span> Open to new opportunities</p>
+                <h1>Hi, I'm <span class="gradient">Hardeep Singh</span></h1>
+                <h2 class="role">Tech Lead &amp; iOS Developer</h2>
+                <p class="lead">I build scalable, high-performance mobile apps with <strong>Swift</strong> and <strong>SwiftUI</strong>, and lead teams that ship quality software. 12+ years of turning complex problems into delightful experiences.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn"><i class="fas fa-paper-plane"></i> Get in touch</a>
+                    <a href="https://www.linkedin.com/in/hardeep-dev/" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                </div>
+                <ul class="hero-meta">
+                    <li><i class="fas fa-location-dot"></i> Auckland, New Zealand</li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:contact@hardeep-singh.com">contact@hardeep-singh.com</a></li>
+                </ul>
+            </div>
+            <div class="hero-photo reveal">
+                <div class="photo-ring">
+                    <img src="assets/profile.jpg" alt="Portrait of Hardeep Singh" width="612" height="640">
+                </div>
+                <div class="badge badge-1"><i class="fab fa-apple"></i> iOS Expert</div>
+                <div class="badge badge-2"><i class="fas fa-code"></i> 12+ yrs</div>
+            </div>
         </div>
-    </header>    
-
-    <section class="section">
-        <h2>Tech Lead - iOS Developer</h2>
-        <p>Accomplished mobile engineering leader with 12+ years of expertise in iOS development, specializing in designing and implementing scalable architectures, <strong>Swift</strong>, <strong>SwiftUI</strong>, and <strong>CI/CD</strong> pipelines. Proven ability to drive high-quality code standards, lead and mentor cross-functional teams, and deliver feature-rich, high-performance mobile applications. Experienced in <strong>TDD</strong>, <strong>Agile</strong> methodologies, and optimizing complex systems for scalability, performance, and user experience. Passionate about fostering technical excellence, driving innovation, and leading continuous improvement initiatives to build robust, maintainable, and secure systems that align with business objectives.</p>
+        <div class="container stats reveal">
+            <div class="stat"><strong>12+</strong><span>Years in iOS</span></div>
+            <div class="stat"><strong>30+</strong><span>Engineers led</span></div>
+            <div class="stat"><strong>80%</strong><span>Test coverage achieved</span></div>
+            <div class="stat"><strong>3</strong><span>Company awards</span></div>
+        </div>
     </section>
 
-    <section class="section">
-        <h2>Skills</h2>
-        <div class="skills">
-            <span>Xcode</span><span>iOS</span><span>Swift</span><span>SwiftUI</span><span>Objective-C</span>
-            <span>MVVM</span><span>MVC</span><span>Clean Architecture</span><span>API Design</span><span>REST APIs</span>
-            <span>GraphQL</span><span>CI/CD</span><span>Azure DevOps</span><span>Bitrise</span><span>Fastlane</span>
-            <span>TDD</span><span>Unit Testing</span><span>UI Testing</span><span>Integration Testing</span><span>XCTest</span>
-            <span>Node.js</span><span>TypeScript</span><span>Performance Optimization</span><span>Code Quality</span>
-            <span>Automation</span><span>Mentorship</span><span>Team Building</span><span>Agile</span>
-            <span>Collaboration</span><span>Sprint Planning</span><span>Risk Management</span><span>Problem-Solving</span>
-            <span>Innovation</span><span>Continuous Improvement</span><span>Security Best Practices</span><span>Scalability</span>
-            <span>Figma</span>
+    <!-- About -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">01 — About</span>
+                <h2>Engineering leader, hands-on builder</h2>
+            </div>
+            <div class="card about-card reveal">
+                <p>Accomplished mobile engineering leader with 12+ years of expertise in iOS development, specializing in designing and implementing scalable architectures, <strong>Swift</strong>, <strong>SwiftUI</strong>, and <strong>CI/CD</strong> pipelines. Proven ability to drive high-quality code standards, lead and mentor cross-functional teams, and deliver feature-rich, high-performance mobile applications.</p>
+                <p>Experienced in <strong>TDD</strong>, <strong>Agile</strong> methodologies, and optimizing complex systems for scalability, performance, and user experience. Passionate about fostering technical excellence, driving innovation, and leading continuous improvement initiatives to build robust, maintainable, and secure systems that align with business objectives.</p>
+            </div>
         </div>
-    </section> 
-</div>
-
-<div>
-    <style>
-.container24 {
-        max-width: 800px;
-        margin: 20px auto;
-        padding: 20px;
-        background-color: #66cca205;
-        border-radius: 8px;
-        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
-    }
-    </style>
-
-<div class="container_header">
-    <h1>Recent Work Experience</h1>
-
-</div>
-<section class="container24">
-   
-    <h3>Mobile Application Developer (iOS) - Spark New Zealand</h3>
-    <p><strong>10/2023 - Present</strong> | Auckland, New Zealand</p>
-    <ul>
-        <li>Develop and maintain the Spark iOS app using both <strong>UIKit</strong> and <strong>SwiftUI</strong>.</li>
-        <li>BFF (Backend for Frontend) APIs development in <strong>Node.js</strong> and <strong>TypeScript</strong> for mobile applications.</li>
-        <li>Set up and maintain <strong>CI/CD</strong> in <strong>Azure DevOps</strong>.</li>
-        <li>Participated in <strong>Agile/Scrum</strong> development processes, contributing to sprint planning and daily stand-up meetings.</li>
-        <li>Collaborated with the testing team to identify and fix critical bugs.</li>
-    </ul>
-
-    <h3>Senior iOS Developer - Freelancer</h3>
-    <p><strong>01/2023 - 06/2023</strong> | Toronto, Canada (Fully Remote Work)</p>
-    <ul>
-        <li>Served as a Senior iOS developer on the Mvtx iOS SDK.</li>
-        <li>Updated and enhanced the user experience by suggesting and implementing better flows, minimizing QA risks.</li>
-        <li>Optimized the codebase using <strong>Xcode</strong> profiling tools, improving build time and runtime performance.</li>
-        <li>Automated unit and <strong>UI</strong> test suites, improving development efficiency.</li>
-        <li>Helped increase test coverage from 30% to 80% with comprehensive testing.</li>
-        <li>Set up and maintained <strong>CI/CD</strong> in <strong>Bitrise</strong>.</li>
-    </ul>
-
-    <h3>Tech Lead - Proteam Web Services Pvt. Ltd. (Tribe Fitness)</h3>
-    <p><strong>06/2021 - 12/2022</strong> | Gurgaon, India</p>
-    <ul>
-        <li>Developed the Tribe Fitness iOS platform, including live streaming, on-demand content, and performance metrics.</li>
-        <li>Designed architecture for both <strong>Android</strong> and <strong>iOS</strong> platforms, leading cross-functional teams.</li>
-        <li>Maintained high code quality standards through rigorous reviews and best practices.</li>
-        <li>Evaluated and integrated open-source technologies for optimal performance and responsiveness.</li>
-    </ul>
-
-    <h3>Tech Lead - Click Labs (Jungleworks)</h3>
-    <p><strong>05/2016 - 07/2021</strong> | Chandigarh, India</p>
-    <ul>
-        <li>Led a 30+ member iOS team, fostering growth through training and mentorship.</li>
-        <li>Managed onboarding and integration of new developers into projects.</li>
-        <li>Ensured consistent code quality and adherence to standards through automated testing.</li>
-    </ul>
-
-    <h3>Senior Software Engineer - Xicom Technologies Pvt Ltd</h3>
-    <p><strong>04/2015 - 04/2016</strong> | Chandigarh, India</p>
-    <ul>
-        <li>Led the complete development lifecycle of iOS applications, from concept to release.</li>
-        <li>Collaborated closely with cross-functional teams to align solutions with business needs.</li>
-        <li>Resolved challenging technical issues to maintain app stability and performance.</li>
-    </ul>
-</section>
-
-<div class="container_header">
-    <h2>Project Highlights</h2>
-</div>
-
-<section class="container24">
-
-    <h3>Tribe Fitness</h3>
-    <ul>
-        <li>Played a crucial role in the development and launch of the Tribe app, bringing interactive workouts to gyms and studios.</li>
-        <li>Implemented real-time heart rate tracking, performance stats, and device integration.</li>
-        <li>Optimized the app for multiple platforms including smartphones, TVs, and web browsers.</li>
-        <a href="https://apps.apple.com/in/app/tribe-inc/id1517775081" target="_blank">App Store Link</a>
-    </ul>
-
-    <h3>Scopeworker</h3>
-    <ul>
-        <li>Enterprise B2B SaaS marketplace designed for telecom industry experts.</li>
-        <li>Implemented location tracking-based monetization logic using <strong>Core Location</strong>.</li>
-        <a href="https://apps.apple.com/us/app/scopeworker/id1449832813" target="_blank">App Store Link</a>
-    </ul>
-
-    <h3>Yelo</h3>
-    <ul>
-        <li>Key contributor to the development of Yelo, a cloud-based on-demand ordering platform.</li>
-        <li>Implemented marketing strategies to enhance user acquisition and visibility.</li>
-        <a href="https://apps.apple.com/in/app/tookan-agent/id997255391" target="_blank">App Store Link</a>
-    </ul>
-
-    <h3>ADNOC Dist</h3>
-    <ul>
-        <li>Developed features for ADNOC's distribution app, including cashless shopping and station locator.</li>
-        <a href="https://apps.apple.com/us/app/adnoc-dist/id1015371099" target="_blank">App Store Link</a>
-    </ul>
-
-   
-</section>
-
-<div class="container_header">
-    <h2>Honor Awards</h2>
-</div>
-       <section class="container24">
-        <h2></h2>
-        <ul>
-            <li><strong>Certificate of Innovator</strong> | ClickLabs (Jungleworks) | <em>03/2019</em></li>
-            <li><strong>Employee of the Quarter</strong> | ClickLabs (Jungleworks) | <em>12/2017</em></li>
-            <li><strong>Employee of the Quarter</strong> | ClickLabs (Jungleworks) | <em>10/2016</em></li>
-        </ul>
     </section>
-</div>
 
-<footer>
-    <p>&copy; 2024 hardeep-singh. All rights reserved.</p>
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">02 — Skills</span>
+                <h2>What I work with</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="card skill-card reveal">
+                    <div class="icon"><i class="fab fa-swift"></i></div>
+                    <h3>iOS &amp; Languages</h3>
+                    <div class="chips">
+                        <span>Swift</span><span>SwiftUI</span><span>UIKit</span><span>Objective-C</span><span>Xcode</span><span>iOS</span>
+                    </div>
+                </div>
+                <div class="card skill-card reveal">
+                    <div class="icon"><i class="fas fa-sitemap"></i></div>
+                    <h3>Architecture &amp; APIs</h3>
+                    <div class="chips">
+                        <span>MVVM</span><span>MVC</span><span>Clean Architecture</span><span>API Design</span><span>REST APIs</span><span>GraphQL</span><span>Node.js</span><span>TypeScript</span>
+                    </div>
+                </div>
+                <div class="card skill-card reveal">
+                    <div class="icon"><i class="fas fa-rocket"></i></div>
+                    <h3>CI/CD &amp; Testing</h3>
+                    <div class="chips">
+                        <span>Azure DevOps</span><span>Bitrise</span><span>Fastlane</span><span>TDD</span><span>XCTest</span><span>Unit Testing</span><span>UI Testing</span><span>Integration Testing</span>
+                    </div>
+                </div>
+                <div class="card skill-card reveal">
+                    <div class="icon"><i class="fas fa-gauge-high"></i></div>
+                    <h3>Quality &amp; Performance</h3>
+                    <div class="chips">
+                        <span>Performance Optimization</span><span>Code Quality</span><span>Automation</span><span>Security Best Practices</span><span>Scalability</span><span>Figma</span>
+                    </div>
+                </div>
+                <div class="card skill-card skill-card-wide reveal">
+                    <div class="icon"><i class="fas fa-users"></i></div>
+                    <h3>Leadership</h3>
+                    <div class="chips">
+                        <span>Mentorship</span><span>Team Building</span><span>Agile</span><span>Collaboration</span><span>Sprint Planning</span><span>Risk Management</span><span>Problem-Solving</span><span>Innovation</span><span>Continuous Improvement</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">03 — Experience</span>
+                <h2>Where I've worked</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <div class="card">
+                        <div class="job-head">
+                            <div>
+                                <h3>Mobile Application Developer (iOS)</h3>
+                                <p class="company">Spark New Zealand</p>
+                            </div>
+                            <div class="job-meta">
+                                <span class="pill pill-accent">10/2023 – Present</span>
+                                <span class="muted"><i class="fas fa-location-dot"></i> Auckland, New Zealand</span>
+                            </div>
+                        </div>
+                        <ul class="ticks">
+                            <li>Develop and maintain the Spark iOS app using both <strong>UIKit</strong> and <strong>SwiftUI</strong>.</li>
+                            <li>BFF (Backend for Frontend) APIs development in <strong>Node.js</strong> and <strong>TypeScript</strong> for mobile applications.</li>
+                            <li>Set up and maintain <strong>CI/CD</strong> in <strong>Azure DevOps</strong>.</li>
+                            <li>Participated in <strong>Agile/Scrum</strong> development processes, contributing to sprint planning and daily stand-up meetings.</li>
+                            <li>Collaborated with the testing team to identify and fix critical bugs.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="card">
+                        <div class="job-head">
+                            <div>
+                                <h3>Senior iOS Developer</h3>
+                                <p class="company">Freelancer</p>
+                            </div>
+                            <div class="job-meta">
+                                <span class="pill">01/2023 – 06/2023</span>
+                                <span class="muted"><i class="fas fa-globe"></i> Toronto, Canada (Remote)</span>
+                            </div>
+                        </div>
+                        <ul class="ticks">
+                            <li>Served as a Senior iOS developer on the Mvtx iOS SDK.</li>
+                            <li>Updated and enhanced the user experience by suggesting and implementing better flows, minimizing QA risks.</li>
+                            <li>Optimized the codebase using <strong>Xcode</strong> profiling tools, improving build time and runtime performance.</li>
+                            <li>Automated unit and <strong>UI</strong> test suites, improving development efficiency.</li>
+                            <li>Helped increase test coverage from 30% to 80% with comprehensive testing.</li>
+                            <li>Set up and maintained <strong>CI/CD</strong> in <strong>Bitrise</strong>.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="card">
+                        <div class="job-head">
+                            <div>
+                                <h3>Tech Lead</h3>
+                                <p class="company">Proteam Web Services Pvt. Ltd. (Tribe Fitness)</p>
+                            </div>
+                            <div class="job-meta">
+                                <span class="pill">06/2021 – 12/2022</span>
+                                <span class="muted"><i class="fas fa-location-dot"></i> Gurgaon, India</span>
+                            </div>
+                        </div>
+                        <ul class="ticks">
+                            <li>Developed the Tribe Fitness iOS platform, including live streaming, on-demand content, and performance metrics.</li>
+                            <li>Designed architecture for both <strong>Android</strong> and <strong>iOS</strong> platforms, leading cross-functional teams.</li>
+                            <li>Maintained high code quality standards through rigorous reviews and best practices.</li>
+                            <li>Evaluated and integrated open-source technologies for optimal performance and responsiveness.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="card">
+                        <div class="job-head">
+                            <div>
+                                <h3>Tech Lead</h3>
+                                <p class="company">Click Labs (Jungleworks)</p>
+                            </div>
+                            <div class="job-meta">
+                                <span class="pill">05/2016 – 07/2021</span>
+                                <span class="muted"><i class="fas fa-location-dot"></i> Chandigarh, India</span>
+                            </div>
+                        </div>
+                        <ul class="ticks">
+                            <li>Led a 30+ member iOS team, fostering growth through training and mentorship.</li>
+                            <li>Managed onboarding and integration of new developers into projects.</li>
+                            <li>Ensured consistent code quality and adherence to standards through automated testing.</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="timeline-item reveal">
+                    <div class="card">
+                        <div class="job-head">
+                            <div>
+                                <h3>Senior Software Engineer</h3>
+                                <p class="company">Xicom Technologies Pvt Ltd</p>
+                            </div>
+                            <div class="job-meta">
+                                <span class="pill">04/2015 – 04/2016</span>
+                                <span class="muted"><i class="fas fa-location-dot"></i> Chandigarh, India</span>
+                            </div>
+                        </div>
+                        <ul class="ticks">
+                            <li>Led the complete development lifecycle of iOS applications, from concept to release.</li>
+                            <li>Collaborated closely with cross-functional teams to align solutions with business needs.</li>
+                            <li>Resolved challenging technical issues to maintain app stability and performance.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">04 — Projects</span>
+                <h2>Project highlights</h2>
+            </div>
+            <div class="projects-grid">
+                <article class="card project-card reveal">
+                    <div class="project-top">
+                        <div class="icon"><i class="fas fa-heart-pulse"></i></div>
+                        <a href="https://apps.apple.com/in/app/tribe-inc/id1517775081" target="_blank" rel="noopener" class="project-link" aria-label="Tribe Fitness on the App Store"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                    <h3>Tribe Fitness</h3>
+                    <ul class="ticks">
+                        <li>Played a crucial role in the development and launch of the Tribe app, bringing interactive workouts to gyms and studios.</li>
+                        <li>Implemented real-time heart rate tracking, performance stats, and device integration.</li>
+                        <li>Optimized the app for multiple platforms including smartphones, TVs, and web browsers.</li>
+                    </ul>
+                    <a href="https://apps.apple.com/in/app/tribe-inc/id1517775081" target="_blank" rel="noopener" class="store-link"><i class="fab fa-app-store-ios"></i> View on App Store</a>
+                </article>
+
+                <article class="card project-card reveal">
+                    <div class="project-top">
+                        <div class="icon"><i class="fas fa-tower-cell"></i></div>
+                        <a href="https://apps.apple.com/us/app/scopeworker/id1449832813" target="_blank" rel="noopener" class="project-link" aria-label="Scopeworker on the App Store"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                    <h3>Scopeworker</h3>
+                    <ul class="ticks">
+                        <li>Enterprise B2B SaaS marketplace designed for telecom industry experts.</li>
+                        <li>Implemented location tracking-based monetization logic using <strong>Core Location</strong>.</li>
+                    </ul>
+                    <a href="https://apps.apple.com/us/app/scopeworker/id1449832813" target="_blank" rel="noopener" class="store-link"><i class="fab fa-app-store-ios"></i> View on App Store</a>
+                </article>
+
+                <article class="card project-card reveal">
+                    <div class="project-top">
+                        <div class="icon"><i class="fas fa-bag-shopping"></i></div>
+                        <a href="https://apps.apple.com/in/app/tookan-agent/id997255391" target="_blank" rel="noopener" class="project-link" aria-label="Yelo on the App Store"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                    <h3>Yelo</h3>
+                    <ul class="ticks">
+                        <li>Key contributor to the development of Yelo, a cloud-based on-demand ordering platform.</li>
+                        <li>Implemented marketing strategies to enhance user acquisition and visibility.</li>
+                    </ul>
+                    <a href="https://apps.apple.com/in/app/tookan-agent/id997255391" target="_blank" rel="noopener" class="store-link"><i class="fab fa-app-store-ios"></i> View on App Store</a>
+                </article>
+
+                <article class="card project-card reveal">
+                    <div class="project-top">
+                        <div class="icon"><i class="fas fa-gas-pump"></i></div>
+                        <a href="https://apps.apple.com/us/app/adnoc-dist/id1015371099" target="_blank" rel="noopener" class="project-link" aria-label="ADNOC Dist on the App Store"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                    <h3>ADNOC Dist</h3>
+                    <ul class="ticks">
+                        <li>Developed features for ADNOC's distribution app, including cashless shopping and station locator.</li>
+                    </ul>
+                    <a href="https://apps.apple.com/us/app/adnoc-dist/id1015371099" target="_blank" rel="noopener" class="store-link"><i class="fab fa-app-store-ios"></i> View on App Store</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards -->
+    <section id="awards" class="section">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">05 — Awards</span>
+                <h2>Honors &amp; recognition</h2>
+            </div>
+            <div class="awards-grid">
+                <div class="card award-card reveal">
+                    <i class="fas fa-lightbulb"></i>
+                    <h3>Certificate of Innovator</h3>
+                    <p>ClickLabs (Jungleworks)</p>
+                    <span class="pill">03/2019</span>
+                </div>
+                <div class="card award-card reveal">
+                    <i class="fas fa-trophy"></i>
+                    <h3>Employee of the Quarter</h3>
+                    <p>ClickLabs (Jungleworks)</p>
+                    <span class="pill">12/2017</span>
+                </div>
+                <div class="card award-card reveal">
+                    <i class="fas fa-medal"></i>
+                    <h3>Employee of the Quarter</h3>
+                    <p>ClickLabs (Jungleworks)</p>
+                    <span class="pill">10/2016</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="card contact-card reveal">
+                <span class="section-tag">06 — Contact</span>
+                <h2>Let's build something great together</h2>
+                <p class="muted">Have a project, role or idea in mind? I'd love to hear from you.</p>
+                <div class="contact-grid">
+                    <a class="contact-item" href="mailto:contact@hardeep-singh.com">
+                        <i class="fas fa-envelope"></i>
+                        <span><small>Email</small>contact@hardeep-singh.com</span>
+                    </a>
+                    <a class="contact-item" href="tel:+64223121404">
+                        <i class="fas fa-phone"></i>
+                        <span><small>Phone</small>+64 22 312 1404</span>
+                    </a>
+                    <a class="contact-item" href="https://www.linkedin.com/in/hardeep-dev/" target="_blank" rel="noopener">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span><small>LinkedIn</small>in/hardeep-dev</span>
+                    </a>
+                    <a class="contact-item" href="https://www.google.com/maps/place/Auckland,+New+Zealand" target="_blank" rel="noopener">
+                        <i class="fas fa-location-dot"></i>
+                        <span><small>Location</small>Auckland, New Zealand</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-inner">
+        <p>&copy; <span id="year">2026</span> Hardeep Singh. All rights reserved.</p>
+        <div class="socials">
+            <a href="https://www.linkedin.com/in/hardeep-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:contact@hardeep-singh.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            <a href="tel:+64223121404" aria-label="Phone"><i class="fas fa-phone"></i></a>
+        </div>
+    </div>
 </footer>
 
+<script>
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+        const open = links.classList.toggle('open');
+        toggle.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        links.classList.remove('open');
+        toggle.setAttribute('aria-expanded', false);
+    }));
+
+    // Nav shadow on scroll
+    const nav = document.querySelector('.nav');
+    const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 10);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Reveal on scroll + active nav link
+    if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        const navMap = {};
+        links.querySelectorAll('a[href^="#"]').forEach(a => navMap[a.getAttribute('href').slice(1)] = a);
+        const so = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if (e.isIntersecting && navMap[e.target.id]) {
+                    Object.values(navMap).forEach(a => a.classList.remove('active'));
+                    navMap[e.target.id].classList.add('active');
+                }
+            });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        document.querySelectorAll('main section[id]').forEach(s => so.observe(s));
+    } else {
+        document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
+    }
+</script>
 </body>
 </html>

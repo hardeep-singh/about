@@ -259,6 +259,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
 }
 .award-card h3 { font-size: 18px; }
 .award-card p { color: var(--muted); margin: 6px 0 14px; }
+.award-desc { display: block; color: #b6c2cd; font-size: 15px; }
 
 /* Contact */
 .contact-card {
